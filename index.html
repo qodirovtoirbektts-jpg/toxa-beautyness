@@ -1,394 +1,146 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beautyness — Premium goʻzallik saloni va SPA markazi</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f43f5e'><path d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nafosat saloni (Toxa) — Goʻzallik saloni va SPA markazi</title>
+<meta name="description" content="Salon Mirobodning tinch koʻchasida, ikkinchi qavatda. Musiqa past, choy issiq, ustalar esa vaqtingizni hurmat qiladi: band qilingan vaqtda boshlaymiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#9d174d;--dark:#2e0717;--accent:#a16207;--soft:#fcf1f5;--font:'Manrope'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-spa" aria-hidden="true"></i></span><span>Nafosat saloni <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Band qilish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-sparkle"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
-        <span class="logo-name">Beauty<span>ness</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#haqimizda" class="nav-link">Biz haqimizda</a>
-        <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
-        <a href="#ustalar" class="nav-link">Mutaxassislar</a>
-        <a href="#narxlar" class="nav-link">Narxlar</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#yozilish" class="btn btn-rose nav-btn">Qabulga yozilish</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Goʻzallik saloni va SPA markazi</p>
+      <h1>Bir soat oʻzingiz uchun — massaj, yuz parvarishi yoki manikyur</h1>
+      <p class="lead">Salon Mirobodning tinch koʻchasida, ikkinchi qavatda. Musiqa past, choy issiq, ustalar esa vaqtingizni hurmat qiladi: band qilingan vaqtda boshlaymiz.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Band qilish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Har kuni 9:00 – 21:00</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Faqat ayollar uchun</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Sovgʻa sertifikati bor</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c05.jpg" alt="Nafosat saloni" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="rose-badge"><i class="fa-solid fa-spa" aria-hidden="true"></i> Tabiiy goʻzallik va nafislik</div>
-        <h1 class="hero-title">Oʻzingizga vaqt ajrating — siz eng yaxshisiga loyiqsiz</h1>
-        <p class="hero-desc">
-          Beautyness — shinam muhit, yuqori darajadagi xizmat, Fransiya va Italiya premium kosmetikasi bilan goʻzalligingizni yanada yorqin namoyon etuvchi goʻzallik saloni.
-        </p>
-        <div class="hero-actions">
-          <a href="#yozilish" class="btn btn-rose btn-lg">Vaqtni band qilish</a>
-          <a href="#xizmatlar" class="btn btn-outline-rose btn-lg">Xizmatlar roʻyxati</a>
-        </div>
-        <div class="hero-highlights">
-          <div class="hl-item">
-            <span class="hl-num">100%</span>
-            <span class="hl-txt">Original kosmetika</span>
-          </div>
-          <div class="hl-item">
-            <span class="hl-num">8 yillik</span>
-            <span class="hl-txt">Salondagi anʼana</span>
-          </div>
-          <div class="hl-item">
-            <span class="hl-num">4 500+</span>
-            <span class="hl-txt">Mamnun mehmonlar</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="spa-card">
-          <div class="spa-tag">Salondagi taklif</div>
-          <div class="spa-illustration">
-            <svg viewBox="0 0 160 120" width="130" height="96" fill="none">
-              <circle cx="80" cy="50" r="36" fill="#fdf2f8" stroke="#f43f5e" stroke-width="2"/>
-              <path d="M60 48C60 38 70 30 80 30C90 30 100 38 100 48C100 58 88 64 80 72C72 64 60 58 60 48Z" fill="#fb7185"/>
-              <path d="M45 95C45 80 60 70 80 70C100 70 115 80 115 95V105H45V95Z" fill="#fce7f3"/>
-            </svg>
-          </div>
-          <div class="spa-info">
-            <span class="spa-cat">SPA & Relaks</span>
-            <h3>Aromaterapiya va Yuz Parvarishi</h3>
-            <p>Tabiiy efir moylari bilan chuqur namlantirish va yengil yuz massaji.</p>
-            <div class="spa-price-box">
-              <span class="spa-price">220 000 soʻm</span>
-              <span class="spa-duration">60 daqiqa</span>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="SPA va massaj" aria-selected="false">SPA va massaj</button><button type="button" role="tab" data-g="Yuz parvarishi" aria-selected="false">Yuz parvarishi</button><button type="button" role="tab" data-g="Tirnoq va soch" aria-selected="false">Tirnoq va soch</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="SPA va massaj">
+        <div><h3>Klassik massaj</h3><p>Butun tana, 60 daqiqa</p></div>
+        <div class="price"><b>300 000 soʻm</b><span>/ seans</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="SPA va massaj">
+        <div><h3>Toshli massaj</h3><p>Issiq toshlar bilan, 75 daqiqa</p></div>
+        <div class="price"><b>400 000 soʻm</b><span>/ seans</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="SPA va massaj">
+        <div><h3>SPA dasturi</h3><p>Hammom, skrab, massaj va choy, 2 soat</p></div>
+        <div class="price"><b>650 000 soʻm</b><span>/ dastur</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Yuz parvarishi">
+        <div><h3>Yuz tozalash</h3><p>Kosmetolog, ultratovush va niqob</p></div>
+        <div class="price"><b>350 000 soʻm</b><span>/ seans</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Yuz parvarishi">
+        <div><h3>Namlantiruvchi parvarish</h3><p>Quruq teri uchun, 50 daqiqa</p></div>
+        <div class="price"><b>280 000 soʻm</b><span>/ seans</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Tirnoq va soch">
+        <div><h3>Manikyur va gel lak</h3><p>Apparatli, rang tanlash bilan</p></div>
+        <div class="price"><b>170 000 soʻm</b><span>/ xizmat</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Tirnoq va soch">
+        <div><h3>Soch parvarishi</h3><p>Keratin yoki botoks, oʻrta uzunlik</p></div>
+        <div class="price"><b>600 000 soʻm</b><span>/ xizmat</span><button type="button" class="pick" data-id="x6">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- BIZ HAQIMIZDA -->
-  <section class="section bg-light" id="haqimizda">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Salon haqida</span>
-        <h2 class="section-title">Nafosat va xotirjamlik maskani</h2>
-        <p class="section-desc">Bizda har bir mehmonga alohida mehr va individual yondashuv koʻrsatiladi.</p>
-      </div>
-
-      <div class="about-cards">
-        <div class="ab-card">
-          <div class="ab-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
-          <h3>Xavfsiz va toza</h3>
-          <p>Barcha uskunalarimiz 3 bosqichli tibbiy sterilizatsiyadan oʻtadi, xavfsizligingizga toʻliq kafolat beramiz.</p>
-        </div>
-        <div class="ab-card">
-          <div class="ab-icon"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></div>
-          <h3>Shinam muhit</h3>
-          <p>Yumshoq musiqa, xushboʻy choy yoki qahva bilan maroqli dam oling va oʻzingizni erkin his qiling.</p>
-        </div>
-        <div class="ab-card">
-          <div class="ab-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
-          <h3>Xalqaro toifali ustalar</h3>
-          <p>Bizning stilist va kosmetologlarimiz eng soʻnggi goʻzallik trendlarini muntazam oʻrganib boradilar.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c09.jpg" alt="Nafosat saloni" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Kichik salon, doimiy ustalar</h2>
+      <p>Salonda olti nafar usta ishlaydi va ularning har biri oʻz mijozlarini yillar davomida biladi. Kosmetika va moylarni faqat rasmiy distribyutorlardan olamiz, sochiq va choyshablar har bir mijozdan keyin almashtiriladi.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Har bir mijozga yangi bir martalik toʻplam</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Doimiy mijozlarga 10% chegirma</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Kelinlar uchun toʻy oldi dasturi</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- XIZMATLAR -->
-  <section class="section" id="xizmatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Goʻzallik menyusi</span>
-        <h2 class="section-title">Salonimizning asosiy xizmatlari</h2>
-        <p class="section-desc">Soch turmagidan tortib SPA parvarishgacha mukammal koʻrinish.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Xizmatni tanlang</h3><p>Roʻyxatdan</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Vaqtni band qiling</h3><p>Formada yoki telefonda</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Eslatma</h3><p>Bir kun oldin xabar beramiz</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Salonda</h3><p>Choy va tinch xona kutadi</p></li></ol>
+  </div>
+</section>
 
-      <div class="services-grid">
-        <div class="serv-item">
-          <div class="si-icon"><i class="fa-solid fa-scissors" aria-hidden="true"></i></div>
-          <h3>Soch turmagi va boʻyash</h3>
-          <p>Murakkab koloristika, AirTouch, sochni davolash va keratin parvarishi.</p>
-          <span class="si-price">180 000 soʻmdan</span>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Vaqtni koʻchirsam boʻladimi?</summary><p>Ha, kamida 3 soat oldin xabar bersangiz, boshqa kunga koʻchiramiz.</p></details>
+    <details><summary>Sovgʻa sertifikati qancha amal qiladi?</summary><p>Uch oy. Istalgan xizmat uchun ishlatish mumkin.</p></details>
+    <details><summary>Homiladorlar uchun massaj qilasizlarmi?</summary><p>Faqat ikkinchi trimestrdan va shifokor ruxsati bilan, maxsus usulda.</p></details>
+  </div>
+</section>
 
-        <div class="serv-item">
-          <div class="si-icon"><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i></div>
-          <h3>Manikyur va Pedikyur</h3>
-          <p>Apparatli xavfsiz manikyur, gel-lak qoplamasi, zamonaviy dizayn va SPA parvarish.</p>
-          <span class="si-price">120 000 soʻmdan</span>
-        </div>
-
-        <div class="serv-item">
-          <div class="si-icon"><i class="fa-solid fa-spa" aria-hidden="true"></i></div>
-          <h3>Kosmetologiya va Yuz parvarishi</h3>
-          <p>Ultrali tozalash, gialuronli namlantirish, pilling va ajinlarga qarshi massaj.</p>
-          <span class="si-price">250 000 soʻmdan</span>
-        </div>
-
-        <div class="serv-item">
-          <div class="si-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
-          <h3>Vizaj va Makiyaj</h3>
-          <p>Kundalik, kechki va toʻy makiyaji, qosh terish va kiprik laminatsiyasi.</p>
-          <span class="si-price">160 000 soʻmdan</span>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Vaqt band qilish</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998935902614">+998 93 590 26 14</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Mirobod tumani, Nukus koʻchasi, 44-uy, 2-qavat<small>Moʻljal: Mirobod bozori yonida</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Har kuni 9:00 – 21:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>nafosat@salon-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @nafosat_salon</li>
+      </ul>
     </div>
-  </section>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Klassik massaj — 300 000 soʻm</option><option value="x1">Toshli massaj — 400 000 soʻm</option><option value="x2">SPA dasturi — 650 000 soʻm</option><option value="x3">Yuz tozalash — 350 000 soʻm</option><option value="x4">Namlantiruvchi parvarish — 280 000 soʻm</option><option value="x5">Manikyur va gel lak — 170 000 soʻm</option><option value="x6">Soch parvarishi — 600 000 soʻm</option></select></label>
+      <div class="row2">
 
-  <!-- USTALAR -->
-  <section class="section bg-light" id="ustalar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Bizning jamoa</span>
-        <h2 class="section-title">Goʻzalligingizni ishonadigan mutaxassislar</h2>
-        <p class="section-desc">Oʻz kasbining haqiqiy ustalari bilan tanishing.</p>
+        <label>Sana va vaqt<input id="f-date" name="date" type="datetime-local"></label>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Band qilish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="masters-grid">
-        <div class="master-card">
-          <div class="master-avatar">
-            <span>DY</span>
-          </div>
-          <div class="master-info">
-            <span class="m-role">Top-stilist, Kolorist</span>
-            <h3>Dilnoza Yusupova</h3>
-            <p>9 yillik tajriba. Sochni mukammal boʻyash va zamonaviy obraz yaratish ustasi.</p>
-          </div>
-        </div>
-
-        <div class="master-card">
-          <div class="master-avatar">
-            <span>SZ</span>
-          </div>
-          <div class="master-info">
-            <span class="m-role">Vrach-kosmetolog</span>
-            <h3>Sevara Zokirova</h3>
-            <p>7 yillik tibbiy amaliyot. Teri salomatligi va yoshartiruvchi muolajalar mutaxassisi.</p>
-          </div>
-        </div>
-
-        <div class="master-card">
-          <div class="master-avatar">
-            <span>MA</span>
-          </div>
-          <div class="master-info">
-            <span class="m-role">Nail-master</span>
-            <h3>Madina Azimova</h3>
-            <p>6 yillik amaliyot. Mukammal toza manikyur va nozik mualliflik dizaynlari.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- NARXLAR -->
-  <section class="section" id="narxlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Toʻplamlar</span>
-        <h2 class="section-title">Namunaviy goʻzallik paketlari</h2>
-        <p class="section-desc">Bir nechta xizmatni bitta tashrifda qulay narxda oling.</p>
-      </div>
-
-      <div class="packages-grid">
-        <div class="pkg-card">
-          <h3>Tezkor Obraz (Ekspress)</h3>
-          <div class="pkg-price">280 000 soʻm</div>
-          <ul class="pkg-list">
-            <li>Klassik soch turmagi</li>
-            <li>Yengil kundalik makiyaj</li>
-            <li>Ekspress manikyur</li>
-            <li>1.5 soat davom etadi</li>
-          </ul>
-          <a href="#yozilish" class="btn btn-outline-rose btn-block">Tanlash</a>
-        </div>
-
-        <div class="pkg-card popular">
-          <div class="pop-ribbon">Eng koʻp tanlangan</div>
-          <h3>Relaks & Goʻzallik</h3>
-          <div class="pkg-price">490 000 soʻm</div>
-          <ul class="pkg-list">
-            <li>SPA yuz parvarishi va massaj</li>
-            <li>Gel-lak bilan toʻliq manikyur</li>
-            <li>Sochni chuqur namlantiruvchi spa</li>
-            <li>Sovgʻa: yuz uchun nam niqob</li>
-          </ul>
-          <a href="#yozilish" class="btn btn-rose btn-block">Tanlash</a>
-        </div>
-
-        <div class="pkg-card">
-          <h3>Bayramona Obraz</h3>
-          <div class="pkg-price">650 000 soʻm</div>
-          <ul class="pkg-list">
-            <li>Kechki hashamatli makiyaj</li>
-            <li>Toʻy yoki tantana soch turmagi</li>
-            <li>Kiprik laminatsiyasi va qosh</li>
-            <li>Individual stilist maslahati</li>
-          </ul>
-          <a href="#yozilish" class="btn btn-outline-rose btn-block">Tanlash</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mehmonlar fikri</span>
-        <h2 class="section-title">Mijozlarimizning samimiy minnatdorchiligi</h2>
-        <p class="section-desc">Bizni oʻz yaqinlariga tavsiya qilayotgan ayollar.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="review-box">
-          <div class="r-stars">★★★★★</div>
-          <p class="r-text">"Toʻyim oldidan barcha muolajalarni Beautynessʼda qildirdim. Makiyaj ham, soch turmagi ham butun kun davomida ajoyib turdi. Qizlarga katta rahmat!"</p>
-          <div class="r-author">
-            <strong>Kamola Ergasheva</strong>
-            <span>Toshkent</span>
-          </div>
-        </div>
-
-        <div class="review-box">
-          <div class="r-stars">★★★★★</div>
-          <p class="r-text">"Kosmetolog Sevaraning muolajalaridan soʻng terim yangidek boʻlib qoldi. Salondagi sokinlik va chiroyli musiqa esa butun haftalik charchoqni chiqarib yuboradi."</p>
-          <div class="r-author">
-            <strong>Gulsanam Shokirova</strong>
-            <span>Samarqand</span>
-          </div>
-        </div>
-
-        <div class="review-box">
-          <div class="r-stars">★★★★★</div>
-          <p class="r-text">"Doimiy ravishda manikyurga faqat shu yerga kelaman. Qoplamalar bir oy davomida qirilmasdan, juda toza saqlanadi. Sterilizatsiyaga ham qatʼiy amal qilishadi."</p>
-          <div class="r-author">
-            <strong>Zuhra Xoliqova</strong>
-            <span>Toshkent</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- YOZILISH / FORMA -->
-  <section class="section" id="yozilish">
-    <div class="container">
-      <div class="booking-box">
-        <div class="booking-text">
-          <span class="sub-title text-white">Qabulga yozilish</span>
-          <h2 class="booking-title">Oʻzingiz uchun qulay vaqtni band qiling</h2>
-          <p class="booking-desc">
-            Maʼlumotlaringizni qoldiring, administratorimiz 10 daqiqa ichida qoʻngʻiroq qilib, tashrif vaqtini belgilaydi.
-          </p>
-          <div class="booking-info">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Mirzo Ulugʻbek tumani, Mustaqillik shoh koʻchasi, 42-uy</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 99 11</p>
-            <p>⏰ Har kuni: 09:00 — 21:00</p>
-          </div>
-        </div>
-
-        <div class="booking-form-box">
-          <form class="booking-form" action="#yozilish" method="get">
-            <div class="form-group">
-              <label for="b-name">Ismingiz</label>
-              <input type="text" id="b-name" placeholder="Masalan: Shahnoza" required>
-            </div>
-            <div class="form-group">
-              <label for="b-phone">Telefon raqamingiz</label>
-              <input type="tel" id="b-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="b-service">Kerakli xizmat</label>
-              <select id="b-service">
-                <option value="hair">Soch turmagi / Boʻyash</option>
-                <option value="nails">Manikyur va Pedikyur</option>
-                <option value="face">Yuz kosmetologiyasi</option>
-                <option value="makeup">Vizaj / Makiyaj</option>
-                <option value="spa">SPA va Relaks toʻplami</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="b-date">Kutilayotgan sana</label>
-              <input type="date" id="b-date">
-            </div>
-            <button type="submit" class="btn btn-rose btn-block btn-lg">Qabulni tasdiqlash</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-sparkle"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
-            <span class="logo-name text-white">Beauty<span>ness</span></span>
-          </div>
-          <p class="brand-text">
-            Nafislik, goʻzallik va oʻzingizga boʻlgan ishonchni oshiruvchi premium salon.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Xizmatlar</h4>
-          <ul>
-            <li><a href="#xizmatlar">Soch parvarishi</a></li>
-            <li><a href="#xizmatlar">Manikyur va dizayn</a></li>
-            <li><a href="#xizmatlar">Kosmetologiya</a></li>
-            <li><a href="#xizmatlar">SPA toʻplamlar</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Ish tartibi</h4>
-          <p>Dushanba — Yakshanba:</p>
-          <p>09:00 dan 21:00 gacha</p>
-          <p>Dam olish kunlarisiz</p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Aloqa</h4>
-          <p>Toshkent sh., Mustaqillik shoh koʻchasi, 42-uy</p>
-          <p>+998 71 200 99 11</p>
-          <p>info@beautyness-namuna.uz</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Beautyness Saloni. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-spa" aria-hidden="true"></i></span><span>Nafosat saloni <small>(Toxa)</small></span></a><p>Goʻzallik saloni va SPA markazi.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 93 590 26 14</span><span>Har kuni 9:00 – 21:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Spa_massage_parlor_panoramic_view_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg">Basile Morin</a>, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Manicure_kit_late_1940s.jpg">Downtowngal</a>, CC BY-SA 3.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Klassik massaj","price":300000},{"id":"x1","name":"Toshli massaj","price":400000},{"id":"x2","name":"SPA dasturi","price":650000},{"id":"x3","name":"Yuz tozalash","price":350000},{"id":"x4","name":"Namlantiruvchi parvarish","price":280000},{"id":"x5","name":"Manikyur va gel lak","price":170000},{"id":"x6","name":"Soch parvarishi","price":600000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
